@@ -26,35 +26,14 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 Explain the difference between client-side code and server-side code.
 
-Client Side Technology
-• Downloaded to the client machine
-• Executed by the client browser
-• HyperText Markup Language
-• Formatting language (CSS)
-• Interface, Navigation, Data Capture
-• Common client side scripting languages
-• JavaScript (heard of jQuery?)
-• VBScript (only kidding!)
-• Uses
-• Validation of data entered into forms
+<i>Client-Side Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.
 
-Server Side Scripting
-• Executed on server
-• Provides connectivity to databases
-• Implements the systems business logic
-• Generates dynamic web pages
-• Examples are ASP, PHP, Python, etc…
+Server-Side code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.</i>
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-Interacting With Databases
-A key characteristic of web applications is that they interact with databases.
-In our case ASP scripts and .NET environment will be responsible for carrying
-out the typical database interactions:
-• retrieving records from tables in database
-• updating, inserting and deleting records
-It is also possible to write scripts that create tables dynamically
+<i>A database is an organized collection of data stored and accessed electronically from a computer system therefore it is useful in web applications to be able search, sort, filter, and present information based upon web requests from users. In the case of ASP scripts and .NET environment, you can retrieve, update, insert and delete records.</i>
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
