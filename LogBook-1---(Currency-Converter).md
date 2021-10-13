@@ -13,8 +13,8 @@ https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/
 
 <p float="left">
 Initial Page including styled placeholders <br>
-<img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Initial%20Page.png" width="300"/)
-<br>
+<img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Initial%20Page.png" width="300"/>
+
 Name input validation <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Sign%20in%20name%20Validation.png" width="300"/>
 
