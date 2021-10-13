@@ -64,23 +64,13 @@ What is the purpose of a database in a web application?
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-Web Forms was never designed to support a loosely coupled approach to web development. The framework was primarily designed to emulate the desktop development experience as much as possible. The entire UI for each page is encapsulated in a <form> element, whether it is needed or not. The tooling promotes a drag-and-drop design experience, at the expense of building any knowledge of the underlying technologies upon which the web is built - HTTP, HTML, CSS. Dependency injection, a technique that underpins loose coupling, was difficult to implement. 
+Although both ASP.NET Webforms and ASP.NET Core Razor are both frameworks, “Web Forms was never designed to support a loosely coupled approach to web development. The framework was primarily designed to emulate the desktop development experience as much as possible” (Brind, 2019). Furthermore, Webforms do not provide structure, markup and server-side code are in two different files, this means if you want to add a data layer, you will have to build one yourself. Creating a data layer is time consuming and costly. (Guevara, 2020)
 
-Then, Microsoft launched .NET Core in 2016, a lighter weight framework designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is also designed to solve other problems. It is modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket. It has been designed to support much more in the way of extensibility. Dependency injection is a first-class feature, supporting loose coupling. And it is performs considerably better than traditional ASP.NET. (Brind, 2019)
+When Microsoft launched .NET Core in 2016, they provided a lighter weight frame-work, designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is “modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket” (Brind, 2019). It is also easier to learn as it has modern, clean syntax, thus providing speed for earlier on developers.
 
 Brind, M. (2019). Razor Pages the Natural Successor to Web Forms. [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
 
-
-
-
-
-ASP.NET Web Forms do not have that structure built in. As mentioned, .aspx pages are comprised of the markup and the server-side code in 2 different files. If you want to have a data layer, you will have to build one yourself. Which is what I, and many other programmers, have done for the past decade.
-
-Creating a Data Access Layer (DAL), however, takes time and there is an associated cost in terms of development time and maintenance time. Much of the 'wiring' between the front-end facing code and the business logic is relegated to the developers. (Guevara, 2020)
-
 Guevara, W. (2020). Should you still be using ASP.NET Web Forms in 2021? [online] ThatSoftwareDude.com. Available at: https://www.thatsoftwaredude.com/content/10371/should-you-still-be-using-aspnet-web-forms-in-2021 [Accessed 13 Oct. 2021].
-
-
 
 
 
@@ -95,6 +85,7 @@ from drop-down list at top of page
 •Save it in an appropriate folder
 •Navigate using browse button
 Empty Websites v. Web Forms
+
 It is possible to create either ‘empty websites’ or
 ‘web forms’ projects
 • Web Forms are full-featured websites, with much
@@ -102,3 +93,12 @@ of the infrastructure already in place.
 • Empty Web Sites are skeletal with stripped-down
 web.config files but do not clutter your site with
 pre-generated files and settings.
+
+Razor Pages
+• A Razor Page is very similar to the “view” component of ASP.NET MVC
+• The Razor Pages framework provides the developer with full control over
+rendered HTML.
+• The framework is built on top of ASP.NET Core MVC, and is enabled by
+default when MVC is enabled in a .NET Core application.
+• You do not need to have any knowledge or understanding of MVC to work
+with Razor Pages.
