@@ -68,19 +68,19 @@ Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET C
 <i>
 Although both ASP.NET Webforms and ASP.NET Core Razor are both frameworks, “Web Forms was never designed to support a loosely coupled approach to web development. The framework was primarily designed to emulate the desktop development experience as much as possible” (Brind, 2019). Furthermore, Webforms do not provide structure, markup and server-side code are in two different files, this means if you want to add a data layer, you will have to build one yourself. Creating a data layer is time consuming and costly. (Guevara, 2020)
 </i>
-
+<br>
 <i>
 When Microsoft launched .NET Core in 2016, they provided a lighter weight frame-work, designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is “modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket” (Brind, 2019). It is also easier to learn as it has modern, clean syntax, thus providing speed for earlier on developers.
 </i>
-
+<br>
 <i>
 Brind, M. (2019). Razor Pages the Natural Successor to Web Forms. [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
 </i>
-
+<br>
 <i>
 Guevara, W. (2020). Should you still be using ASP.NET Web Forms in 2021? [online] ThatSoftwareDude.com. Available at: https://www.thatsoftwaredude.com/content/10371/should-you-still-be-using-aspnet-web-forms-in-2021 [Accessed 13 Oct. 2021].
 </i>
-
+<br>
 
 
 Old School Web Forms
