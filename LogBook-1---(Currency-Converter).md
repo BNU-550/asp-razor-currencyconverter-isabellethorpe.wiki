@@ -1,5 +1,5 @@
 # ASP.NET Web Applications
-Logbook 1 (Unit 2) - Currency Converter
+Logbook 1 (Unit 2) - Currency Converter - By Isabelle Thorpe 
 
 
 ## Task 1 (4 marks)
