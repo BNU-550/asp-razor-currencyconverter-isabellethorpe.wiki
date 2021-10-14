@@ -52,9 +52,9 @@ User feedback, successful conversion <br>
 
 <i>Explain the difference between client-side code and server-side code.</i>
 
-<i>Client-Side Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.</i>
+Client-Side Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.
 
-<i>Server-Side code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.</i>
+Server-Side code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.
 
 ## Question 4 (2 marks)
 <i>What is the purpose of a database in a web application?</i>
@@ -70,7 +70,7 @@ Although both ASP.NET Webforms and ASP.NET Core Razor are both frameworks, “We
 When Microsoft launched .NET Core in 2016, they provided a lighter weight framework, designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is “modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket” (Brind, 2019). It is also easier to learn as it has modern, clean syntax, thus providing speed for earlier on developers. 
 <br>
 
-<i>Specifically within ASP.NET Core, you use Razor pages. A Razor Page is very similar to the “view” component of ASP.NET MVC The Razor Pages framework provides the developer with full control over rendered HTML. And you do not need to have any knowledge or understanding of MVC to work with Razor Pages.
+Specifically, within ASP.NET Core, you use Razor pages. A Razor Page is very similar to the “view” component of ASP.NET MVC The Razor Pages framework provides the developer with full control over rendered HTML. And you do not need to have any knowledge or understanding of MVC to work with Razor Pages.
 <br>
 
 Brind, M. (2019). Razor Pages the Natural Successor to WebForms. [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
