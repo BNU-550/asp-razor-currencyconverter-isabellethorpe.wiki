@@ -51,8 +51,8 @@ User feedback, successful conversion <br>
 ##Black Box Testing for Currency Converter Page
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid number | USD = -1 | Error Message | Error Message | Error Message: "Please" |
-| 02 | Invalid/no number | USD = 0.00 | Error Message | Error Message | Error Message: "Please Fill in this field" |
+| 01 | Invalid number | USD = -1 | Error Message | Error Message | Error Message: "Please enter a number above 0" |
+| 02 | Invalid/no number | USD = 0.00 | Error Message | Error Message | Error Message: "Please fill in this field" |
 | 03 | Positive number | USD = 10 | JPY = 1134.00 | JPY = 1134.00 | User feedback message: "Your currency has been converted!" |
 
 ## Evaluation
