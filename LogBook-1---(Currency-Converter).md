@@ -48,6 +48,25 @@ User feedback, successful conversion <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/User%20feedback%2C%20successful%20conversion.png" width="300"/>
 </p>
 
+##Black Box Testing for Currency Converter Page
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid number | USD = -1 | Error Message | Error Message | Error Message: "Please" |
+| 02 | Invalid/no number | USD = 0.00 | Error Message | Error Message | Error Message: "Please Fill in this field" |
+| 03 | Positive number | USD = 10 | JPY = 1134.00 | JPY = 1134.00 | User feedback message: "Your currency has been converted!" |
+
+## Evaluation
+*The student should add five limitations or useful extensions that could be added to the application*
+1. Extension: Asking the user if they would like to repeat the calculation and successfully re-running
+2. Extension: Validation on the yes or no question if the user puts "43hffd" (anything that is not: yes, no, YES, NO, y/n, or a mix of upper and lower case) then error message: "Error: invalid input".
+3. Improvement: Formatting the yes or no (Repeat Calculation) Question correctly
+4. Improvement: No Web User Interface
+5. Improvement: Does not ask the user if they are sure they want to convert e.g "Feet > Feet". This would be redundant and therefore good to check.
+6. Limitation: Can't convert "Feet > Feet", "Miles > Miles", "Metres > Metres"
+
+
+
+
 ## Question 3 (2 markS)
 
 <i>Explain the difference between client-side code and server-side code.</i>
