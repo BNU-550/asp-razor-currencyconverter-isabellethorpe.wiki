@@ -50,32 +50,30 @@ User feedback, successful conversion <br>
 
 ## Question 3 (2 markS)
 
-Explain the difference between client-side code and server-side code.
+<i>Explain the difference between client-side code and server-side code.</i>
 
 <i>Client-Side Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.</i>
 
 <i>Server-Side code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.</i>
 
 ## Question 4 (2 marks)
-What is the purpose of a database in a web application?
+<i>What is the purpose of a database in a web application?</i>
 
-<i>
-A database is an organized collection of data stored and accessed electronically from a computer system therefore it is useful in web applications to be able to search, sort, filter, and present information based upon web requests from users. In the case of ASP scripts and .NET environment, you can retrieve, update, insert and delete records.</i>
+A database is an organized collection of data stored and accessed electronically from a computer system therefore it is useful in web applications to be able to search, sort, filter, and present information based upon web requests from users. In the case of ASP scripts and .NET environment, you can retrieve, update, insert and delete records.
 
 ## Question 5 (4 marks)
-Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
-<i>
-Although both ASP.NET Webforms and ASP.NET Core Razor are both frameworks, “Web Forms was never designed to support a loosely coupled approach to web development. The framework was primarily designed to emulate the desktop development experience as much as possible” (Brind, 2019). Furthermore, Webforms do not provide structure, markup and server-side code are in two different files, this means if you want to add a data layer, you will have to build one yourself. Creating a data layer is time consuming and costly. (Guevara, 2020)
+<i>Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)</i>
+
+Although both ASP.NET Webforms and ASP.NET Core Razor are both frameworks, “Web Forms was never designed to support a loosely coupled approach to web development. The framework was primarily designed to emulate the desktop development experience as much as possible” (Brind, 2019). Furthermore, Web forms do not provide structure, markup, and server-side code are in two different files, this means if you want to add a data layer, you will have to build one yourself. Creating a data layer is time-consuming and costly. (Guevara, 2020)
 <br>
 
-When Microsoft launched .NET Core in 2016, they provided a lighter weight frame-work, designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is “modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket” (Brind, 2019). It is also easier to learn as it has modern, clean syntax, thus providing speed for earlier on developers. 
+When Microsoft launched .NET Core in 2016, they provided a lighter weight framework, designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is “modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket” (Brind, 2019). It is also easier to learn as it has modern, clean syntax, thus providing speed for earlier on developers. 
 <br>
 
 <i>Specifically within ASP.NET Core, you use Razor pages. A Razor Page is very similar to the “view” component of ASP.NET MVC The Razor Pages framework provides the developer with full control over rendered HTML. And you do not need to have any knowledge or understanding of MVC to work with Razor Pages.
 <br>
 
-Brind, M. (2019). Razor Pages the Natural Successor to Web Forms. [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
+Brind, M. (2019). Razor Pages the Natural Successor to WebForms. [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
 <br>
 
 Guevara, W. (2020). Should you still be using ASP.NET Web Forms in 2021? [online] ThatSoftwareDude.com. Available at: https://www.thatsoftwaredude.com/content/10371/should-you-still-be-using-aspnet-web-forms-in-2021 [Accessed 13 Oct. 2021].
-</i>
