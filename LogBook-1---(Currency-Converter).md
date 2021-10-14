@@ -70,8 +70,9 @@ Although both ASP.NET Webforms and ASP.NET Core Razor are both frameworks, “We
 </i>
 <br>
 <i>
-When Microsoft launched .NET Core in 2016, they provided a lighter weight frame-work, designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is “modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket” (Brind, 2019). It is also easier to learn as it has modern, clean syntax, thus providing speed for earlier on developers.
+When Microsoft launched .NET Core in 2016, they provided a lighter weight frame-work, designed to have no dependencies on Windows, so that it can work on other platforms. .NET Core is “modular in design, enabling the developer to choose the components that they need, rather than being saddled with the overhead of everything in one bucket” (Brind, 2019). It is also easier to learn as it has modern, clean syntax, thus providing speed for earlier on developers. 
 </i>
+<i>Specifically within ASP.NET Core, you use Razor pages. A Razor Page is very similar to the “view” component of ASP.NET MVC The Razor Pages framework provides the developer with full control over rendered HTML. And you do not need to have any knowledge or understanding of MVC to work with Razor Pages.
 <br>
 <i>
 Brind, M. (2019). Razor Pages the Natural Successor to Web Forms. [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
