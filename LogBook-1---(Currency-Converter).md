@@ -56,16 +56,12 @@ User feedback, successful conversion <br>
 | 03 | Positive number | USD = 10 | JPY = 1134.00 | JPY = 1134.00 | User feedback message: "Your currency has been converted!" |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Extension: Asking the user if they would like to repeat the calculation and successfully re-running
-2. Extension: Validation on the yes or no question if the user puts "43hffd" (anything that is not: yes, no, YES, NO, y/n, or a mix of upper and lower case) then error message: "Error: invalid input".
-3. Improvement: Formatting the yes or no (Repeat Calculation) Question correctly
-4. Improvement: No Web User Interface
-5. Improvement: Does not ask the user if they are sure they want to convert e.g "Feet > Feet". This would be redundant and therefore good to check.
-6. Limitation: Can't convert "Feet > Feet", "Miles > Miles", "Metres > Metres"
 
-
-
+1. Extension: Styling on placeholders
+2. Extension: Blackbox testing
+3. Improvement: Offering the user a drop-down list of currencies
+4. Improvement: Using the live currency exchange rate instead of hardcoding
+5. Improvement: Display the exchange rate used
 
 ## Question 3 (2 markS)
 
