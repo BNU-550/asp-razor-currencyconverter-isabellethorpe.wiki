@@ -9,9 +9,21 @@ ASP.NET Core 5.0 Razor Pages Movies Tutorial
 Provide suitable evidence in the form of screenshots that you have:
 
 1. Successfully created a Razor Pages App
+<br>
+<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/InitialPage.jpg" width="300"/>
+
 2. Added a model
+<br>
+<img src=""/>
+
 3. Scaffolded the model 
+<br>
+<img src=""/>
+
 4. Added your 3 favourite movies
+<br>
+<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/MovieList.jpg"/>
+<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/CreateMovie.jpg"/>
 
 Screenshot your code and working UI where appropriate
 
