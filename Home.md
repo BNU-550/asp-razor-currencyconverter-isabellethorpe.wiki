@@ -1,5 +1,4 @@
-# CO550 | Web Applications 
+## # CO550 | Web Applications | Isabelle Thorpe | 22031922
 
-## Isabelle Thorpe | 22031922
 
 
