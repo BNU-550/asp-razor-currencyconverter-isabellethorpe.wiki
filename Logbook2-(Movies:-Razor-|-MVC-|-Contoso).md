@@ -6,7 +6,7 @@ Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
 
 ASP.NET Core 5.0 Razor Pages Movies Tutorial
 
-Provide suitable evidence in the form of screenshots that you have:
+Name can be seen in footer
 
 1. Successfully created a Razor Pages App
 
@@ -25,10 +25,9 @@ Provide suitable evidence in the form of screenshots that you have:
 <img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/MovieList.jpg"  width="450"/>
 <img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/CreateMovie.jpg"  width="450"/>
 
-Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+(Code for ASP Razor Movies)[https://github.com/BNU-550/asp-razor-movies-isabellethorpe/tree/main/ASP-Razor-Movies]
+
 
  
 ## Task 2 MVC Movies (8 Marks)
