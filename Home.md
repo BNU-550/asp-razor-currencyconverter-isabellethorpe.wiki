@@ -4,9 +4,9 @@
 
 [Logbook2 - Movies: Razor | MVC | Contoso](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook2-(Movies:-Razor-%7C-MVC-%7C-Contoso))
 
-[Logbook3 - Software Tools](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook3)
+[Logbook3]()
 
-[Logbook4](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook4)
+[Logbook4 - Software Tools](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook4-(Software-Tools))
 
 [Logbook5](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook5)
 
