@@ -25,8 +25,8 @@ Name can be seen in footer
 <img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/MovieList.jpg"  width="450"/>
 <img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/CreateMovie.jpg"  width="450"/>
 
-
-[Code for ASP Razor Movies](https://github.com/BNU-550/asp-razor-movies-isabellethorpe/tree/main/ASP-Razor-Movies)
+<br>
+## [Code for ASP Razor Movies](https://github.com/BNU-550/asp-razor-movies-isabellethorpe/tree/main/ASP-Razor-Movies)
 
 
  
