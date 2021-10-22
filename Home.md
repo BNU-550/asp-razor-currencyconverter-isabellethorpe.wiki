@@ -2,7 +2,7 @@
 
 [Logbook1 - CurrencyConverter](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/LogBook-1---(Currency-Converter))
 
-[Logbook2 - Movies: Razor | MVC | Contoso](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook2)
+[Logbook2 - Movies: Razor | MVC | Contoso](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook2-(Movies:-Razor-%7C-MVC-%7C-Contoso))
 
 [Logbook3](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook3)
 
