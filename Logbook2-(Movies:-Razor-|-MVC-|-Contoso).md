@@ -14,11 +14,11 @@ Provide suitable evidence in the form of screenshots that you have:
 
 2. Added a model
 <br>
-<img src=""/>
+<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/Model.jpg" width="300"/>
 
-3. Scaffolded the model 
+3. Scaffolded (CRUD) the model 
 <br>
-<img src=""/>
+<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/ScaffoldingCRUD.jpg" width="300"/>
 
 4. Added your 3 favourite movies
 <br>
