@@ -73,8 +73,7 @@ c) Can you use C# code in your Views? (yes/no – and then explain)
 d) Explain the MVVM design pattern used by Razor Pages
 <br>
 
-a)
-### Controllers: 
+a) ### Controllers: 
 
 •	Is responsible for controlling the way that a user interacts with an MVC application
 
@@ -104,8 +103,8 @@ a)
 
 •	In general, you should strive for fat models and skinny controllers
 
+b) Business logic should be contained within models
 
-
-
+c)
 
 
