@@ -7,7 +7,7 @@
 4. What is branching
 5. What is a pull request
 6. What is an Issue
-
+<br>
 1. Git is a distributed version control system.
 2. You can commit your work (save the current version), and then push it up to your repository (from your local device to online). There you can have many versions saved of your work with commit messages to allow you to know which version is which. This means if we make a mistake we are able to find previously saved versions of our work. You can pull a version to your local repo or online. You pull your updates from local drive or online repo.
 3. Cloning allows your to clone a repository on to your local file system or vice versa.
