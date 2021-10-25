@@ -114,9 +114,7 @@ In ASP.NET Core Razor Pages, the C# is kept "behind" the page.
 
 https://docs.microsoft.com/en-us/aspnet/core/mvc/views/overview?view=aspnetcore-5.0
 
-d) Explain the MVVM design pattern used by Razor Pages
-
-Model-View-ViewModel (MVVM) is a structural design pattern that separates objects into three distinct groups:
+d) Model-View-ViewModel (MVVM) is a structural design pattern that separates objects into three distinct groups:
 
 Models hold application data. They’re usually structs or simple classes.
 Views display visual elements and controls on the screen. They’re typically subclasses of UIView.
