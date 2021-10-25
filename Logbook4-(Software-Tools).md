@@ -73,7 +73,8 @@ c) Can you use C# code in your Views? (yes/no – and then explain)
 d) Explain the MVVM design pattern used by Razor Pages
 <br>
 
-a) ### Controllers: 
+a)
+### Controllers: 
 
 •	Is responsible for controlling the way that a user interacts with an MVC application
 
@@ -105,6 +106,28 @@ a) ### Controllers:
 
 b) Business logic should be contained within models
 
-c)
+c) Views can also be deemed as pages. A view is an HTML template with embedded Razor markup. Razor markup is code that interacts with HTML markup to produce a webpage that's sent to the client.
+
+In ASP.NET Core MVC, views are .cshtml files that use the C# programming language in Razor markup. Usually, view files are grouped into folders named for each of the app's controllers. 
+
+In ASP.NET Core Razor Pages, the C# is kept "behind" the page.
+
+https://docs.microsoft.com/en-us/aspnet/core/mvc/views/overview?view=aspnetcore-5.0
+
+d) Explain the MVVM design pattern used by Razor Pages
+
+Model-View-ViewModel (MVVM) is a structural design pattern that separates objects into three distinct groups:
+
+Models hold application data. They’re usually structs or simple classes.
+Views display visual elements and controls on the screen. They’re typically subclasses of UIView.
+View models transform model information into values that can be displayed on a view. They’re usually classes, so they can be passed around as references.
+
+It’s very similar to Model-View-Controller (MVC). Note that the class diagram at the top of this page includes a view controller; view controllers do exist in MVVM, but their role is minimized.
+
+MVVM pattern in Razor Pages has the code-behind as the ViewModel and is tightly coupled with the web logic with OnGet and OnPost methods.
+
+https://stackoverflow.com/questions/55100912/wpf-mvvm-vs-razor-page-mvvm
+
+https://www.raywenderlich.com/books/design-patterns-by-tutorials
 
 
