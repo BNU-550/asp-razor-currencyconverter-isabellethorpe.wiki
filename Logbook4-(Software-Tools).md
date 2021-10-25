@@ -61,7 +61,7 @@ https://docs.microsoft.com/en-us/aspnet/core/security/?view=aspnetcore-5.0
 }
 ```
 
-You are creating a nullable integer - one which can contain the same range of values, but can also contain null
+You are creating a nullable integer - one which can contain the same range of values, but can also contain null.
 
 https://www.codeproject.com/Questions/1120445/Public-actionresult-details-int-Id-what-is-purpose
 
@@ -71,5 +71,29 @@ a) Explain the different roles of Models, Views, and Controllers in the MVC para
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
 c) Can you use C# code in your Views? (yes/no – and then explain)
 d) Explain the MVVM design pattern used by Razor Pages
+<br>
 
-[INSERT ANSWERS HERE]
+a)
+# Controllers: 
+•	Is responsible for controlling the way that a user interacts with an MVC application
+•	Contains the flow control logic for an ASP.NET MVC application
+•	Determines what response to send back to a user when a user makes a browser request
+•	A controller is just a class (e.g. C#)
+•	Controller actions e.g. Index() are exposed by a controller class e.g. HomeController() – these will be accessible on URL’s in the browser 
+
+# Views:
+•	Controller actions e.g. Index() return a view
+•	Contains the HTML markup and content that is sent to the browser 
+•	The equivalent of a page when working with an ASP.NET MVC application, similar to razor page in .NET Core
+
+# Models:
+•	Contains all the application logic that is not contained in a view or a controller
+•	The model should contain all application business logic, validation logic, and database access logic
+•	A view should contain only logic related to generating the user interface. A controller should only contain the bare minimum logic required to return the right view or redirect the user to another action (flow control). Everything else should be contained in the model
+•	In general, you should strive for fat models and skinny controllers
+
+
+
+
+
+
