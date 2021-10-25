@@ -9,21 +9,12 @@ ASP.NET Core 5.0 Razor Pages Movies Tutorial
 Name can be seen in footer
 
 1. Successfully created a Razor Pages App
-
-<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/InitialPage.jpg" width="450"/>
-
 2. Added a model
-
-<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/Model.jpg" width="450"/>
-
 3. Scaffolded (CRUD) the model 
-
-<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/ScaffoldingCRUD.jpg" width="450"/>
-
 4. Added your 3 favourite movies
 
-<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/MovieList.jpg"  width="450"/>
-<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe/blob/main/CreateMovie.jpg"  width="450"/>
+<img src="https://github.com/BNU-550/asp-mvc-movies-isabellethorpe/blob/main/HomePage.jpg"  width="600"/>
+<img src="https://github.com/BNU-550/asp-mvc-movies-isabellethorpe/blob/main/MovieList.jpg"  width="600"/>
 
 <br>
 
