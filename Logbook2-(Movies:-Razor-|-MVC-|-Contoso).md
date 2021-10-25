@@ -36,8 +36,12 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe-1/blob/master/HomePage.jpg"  width="600"/>
+<img src="https://github.com/BNU-550/asp-razor-movies-isabellethorpe-1/blob/master/MovieList.jpg"  width="600"/>
+
+<br>
+
+[Code for ASP MVC Movies](https://github.com/BNU-550/asp-razor-movies-isabellethorpe-1/tree/master)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
