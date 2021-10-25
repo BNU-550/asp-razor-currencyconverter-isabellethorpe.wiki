@@ -74,22 +74,34 @@ d) Explain the MVVM design pattern used by Razor Pages
 <br>
 
 a)
-# Controllers: 
+### Controllers: 
+
 •	Is responsible for controlling the way that a user interacts with an MVC application
+
 •	Contains the flow control logic for an ASP.NET MVC application
+
 •	Determines what response to send back to a user when a user makes a browser request
+
 •	A controller is just a class (e.g. C#)
+
 •	Controller actions e.g. Index() are exposed by a controller class e.g. HomeController() – these will be accessible on URL’s in the browser 
 
-# Views:
+### Views:
+
 •	Controller actions e.g. Index() return a view
+
 •	Contains the HTML markup and content that is sent to the browser 
+
 •	The equivalent of a page when working with an ASP.NET MVC application, similar to razor page in .NET Core
 
-# Models:
+
+### Models:
 •	Contains all the application logic that is not contained in a view or a controller
+
 •	The model should contain all application business logic, validation logic, and database access logic
+
 •	A view should contain only logic related to generating the user interface. A controller should only contain the bare minimum logic required to return the right view or redirect the user to another action (flow control). Everything else should be contained in the model
+
 •	In general, you should strive for fat models and skinny controllers
 
 
