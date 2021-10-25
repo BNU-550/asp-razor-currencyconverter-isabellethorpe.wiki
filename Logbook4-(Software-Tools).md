@@ -21,7 +21,9 @@
 
 6. Issues let you track your work on GitHub, where development happens. When you mention an issue in another issue or pull request, the issue's timeline reflects the cross-reference so that you can keep track of related work. To indicate that work is in progress, you can link an issue to a pull request. When the pull request merges, the linked issue automatically closes.
 
+
 https://docs.microsoft.com/en-us/devops/develop/git/what-is-git
+
 https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
