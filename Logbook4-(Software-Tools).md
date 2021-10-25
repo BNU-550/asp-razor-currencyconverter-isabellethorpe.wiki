@@ -47,7 +47,11 @@ https://getbootstrap.com/docs/4.0/layout/grid/
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+With ASP.NET you can use "Identity" which is an API that supports login functionality in ASP.NET Core MVC web application. Login information will be saved in identity. Identity can also be configured to use the SQL Server database. ASP.NET Core provides many tools and libraries to secure your apps including built-in identity providers, making sign up and login in a lot more secure than building your own, not to mention a lot less time consuming.
+
+https://www.freecodespot.com/blog/asp-net-core-identity/
+
+https://docs.microsoft.com/en-us/aspnet/core/security/?view=aspnetcore-5.0
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
