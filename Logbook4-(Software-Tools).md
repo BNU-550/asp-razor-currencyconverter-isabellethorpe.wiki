@@ -61,7 +61,9 @@ https://docs.microsoft.com/en-us/aspnet/core/security/?view=aspnetcore-5.0
 }
 ```
 
-[INSERT ANSWER HERE]
+You are creating a nullable integer - one which can contain the same range of values, but can also contain null
+
+https://www.codeproject.com/Questions/1120445/Public-actionresult-details-int-Id-what-is-purpose
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
