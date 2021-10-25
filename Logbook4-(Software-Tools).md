@@ -28,12 +28,21 @@ https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+Minification is the process of minimising code and markup in your web pages and script files. It’s one of the main methods used to reduce load times and bandwidth usage on websites. Minification dramatically improves site speed and accessibility, directly translating into a better user experience. It’s also beneficial to users accessing your website through a limited data plan and who would like to save on their bandwidth usage while surfing the web.
+
+https://www.imperva.com/learn/performance/minification/
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+Bootstrap is a potent front-end framework used to create modern websites and web apps. It’s open-source and free to use, yet features numerous HTML and CSS templates for UI interface elements such as buttons and forms. Bootstrap also supports JavaScript extensions.
+
+Software engineers use Bootstrap for a number of different reasons. It is easy to set up and master, it has a lot of components, a good grid system (you can use up to 12 columns to create content alignment), styling for many HTML elements ranging from typography to buttons, as well as support of JavaScript plugins, making it even more flexible.
+
+Bootstrap is great for creating layouts, as its responsive CSS is designed to conform to different devices. It can be employed to ensure consistency, eliminate cross-browser issues, and so on.
+
+https://www.toptal.com/front-end/what-is-bootstrap-a-short-tutorial-on-the-what-why-and-how
+https://getbootstrap.com/docs/4.0/layout/grid/
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
