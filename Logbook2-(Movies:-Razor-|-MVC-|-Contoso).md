@@ -102,12 +102,24 @@ Research the following concepts and explain in your own words what they are and 
 - Model First
 - Code First
 
-(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
+•	Database First
 
-[INSERT ANSWER HERE]
+Database first allows you to use Entity Framework (EF). EF designer provides an interface by generating a data model from the classes and properties which correspond to existing database objects such as tables and columns.
+
+•	Model First
+
+Creating a model first in an edmx. File using EF. This file stores model and mapping information. This works if you don’t have a database yet. The EF designer generates statements to create the database.
+
+•	Code First
+
+Code your own classes and properties first that correspond to tables and columns. You can use your code to create the database using code first migrations to automate the process producing the database. Migrations also allow you to update the synchronisation of your database schema changes when your data model changes. You can choose code first for new development unless you want to use a graphical designer to model database objects and relationships. 
+EF designer only works with Database First and Model First. Project dependent, it may be better suited to avoid Entity Framework designer (code first). This could be if you need more control of your project/ database.
+
+
+(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+In ASP.NET Razor pages we are writing our code first and implementing EF to create the database from our code. 
