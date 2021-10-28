@@ -80,8 +80,9 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/ContosoMVC.jpg"  width="600"/>
+
+[Code for ASP MVC Contoso](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
 
 ## Question 5 (1 mark)
 
