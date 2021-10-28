@@ -59,8 +59,10 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+<img src="https://github.com/BNU-550/asp-razor-contoso-isabellethorpe/blob/master/ContosoRazor.jpg"  width="600"/>
+
+[Code for ASP Razor Contoso](https://github.com/BNU-550/asp-razor-contoso-isabellethorpe)
+
 
 ## Task 4 MVC Contoso (10 marks)
 
