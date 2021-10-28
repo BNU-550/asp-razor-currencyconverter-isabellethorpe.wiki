@@ -1,1 +1,1 @@
-CO550 | Web Applications | Isabelle Thorpe | 22031922
+I hope you enjoy my little wiki
