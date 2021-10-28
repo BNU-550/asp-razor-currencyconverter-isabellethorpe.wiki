@@ -1,1 +1,1 @@
-I hope you enjoy my little wiki
+I hope you've enjoyed my little wiki
