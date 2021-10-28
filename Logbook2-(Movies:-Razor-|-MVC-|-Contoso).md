@@ -88,7 +88,12 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Entity Framework helps to reduce development time and development cost.
+It provides auto-generated code and allows developers to visually design models and mapping of databases.
+It allows easy mapping of Business Objects.
+It helps to perform fast CRUD operations in .NET Applications, which direct database querying does not have.
+
+https://www.partech.nl/nl/publicaties/2020/11/introduction-to-entity-framework#
 
 ## Question 6 (6 marks)
 
