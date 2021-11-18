@@ -24,3 +24,11 @@ Complex data model:
 
 
 [INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+
+/////
+
+Derek says to use the following:
+
+https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-6
+
+/////
