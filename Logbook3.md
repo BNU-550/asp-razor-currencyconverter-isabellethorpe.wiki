@@ -17,7 +17,9 @@ Scaffolding consists of page templates, entity page templates, field page templa
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Showing%20Related%20Data.JPG" width="600"/>
+
+[Code for Student Details](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Views/Students/Details.cshtml)
 
 ## Task 3 (4 marks) Overposting
 
