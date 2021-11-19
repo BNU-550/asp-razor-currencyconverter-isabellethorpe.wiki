@@ -38,11 +38,11 @@ Provide evidence of the following in the form of screenshots:
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Initial%20Database.JPG" width="600"/>
 
-[### Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
+[Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
 
 /////
-
-Derek says to use the following:
+Derek says to 
+use the following:
 
 https://docs.microsoft.com/en-us/aspnet/mvc/overview/older-versions/mvc-music-store/mvc-music-store-part-6
 
