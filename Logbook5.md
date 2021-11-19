@@ -20,8 +20,9 @@ Provide evidence of the following in the form of screenshots:
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Removed%20EnsureCreated.JPG" width="600"/>
 
-<br>
+
 ### Complex data model:
+
 -	Demonstrate the addition of data annotations on the model
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Customise%20Data%20Model.JPG" width="600"/>
@@ -37,8 +38,7 @@ Provide evidence of the following in the form of screenshots:
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Initial%20Database.JPG" width="600"/>
 
-<br>
-[## Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
+[### Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
 
 /////
 
