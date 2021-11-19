@@ -36,13 +36,21 @@ https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
-Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
+Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages) - MVC chosen
 
 Provide evidence for the following in the form of screenshots:
 
--	Sorting students
--	Searching or filtering students
--	Paging the student results
+-	Sorting students (by last name)
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Student%20Index%20Sorted.JPG" width="600"/>
+
+-	Searching or filtering students & Paging the student results
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Filtering.JPG" width="600"/>
+
 -	Student statistics page
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Enrollment%20Stats.JPG" width="600"/>
+
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
