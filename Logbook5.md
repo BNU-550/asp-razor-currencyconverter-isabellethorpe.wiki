@@ -9,7 +9,7 @@ Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
 
 Provide evidence of the following in the form of screenshots:
 
-Migrations:
+### Migrations:
 -	Database successfully dropped
 -	Initial migration successfully created
 
@@ -20,9 +20,8 @@ Migrations:
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Removed%20EnsureCreated.JPG" width="600"/>
 
-
-
-Complex data model:
+<br>
+### Complex data model:
 -	Demonstrate the addition of data annotations on the model
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Customise%20Data%20Model.JPG" width="600"/>
@@ -38,7 +37,8 @@ Complex data model:
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Initial%20Database.JPG" width="600"/>
 
-[Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
+<br>
+[## Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
 
 /////
 
