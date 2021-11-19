@@ -23,7 +23,11 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
-## Task 4 (20 marks) – Sort, Filter, Paging and Group
+Overposting is when a post to a Secret form value occurs. This is unwanted as you don't want the web page to set the Secret property. This could be done by a hacker using a tool such as fiddler. Without the Bind attribute limiting the fields that the model binder uses when it creates an instance, the model binder would pick up on that/a Secret value and use it to create the instance which the hacker specified. This would then update the field in your database to something unwanted. This unwanted data can be used to modify state on the server. For example, a malicious user can set an IsAdmin field to true, even though you didn't render a form field for it. The model binder will dutifully bind the value to the request.
+
+We use the Bind attribute protects against over-posting in create scenarios. The Bind attribute limits the fields that the model binder uses when it creates an instance. You can prevent overposting in edit scenarios by reading the entity from the database first and then calling TryUpdateModel, passing in an explicit allowed properties list.
+
+An alternative way to prevent overposting that's preferred by many developers is to use view models rather than entity classes with model binding. Include only the properties you want to update in the view model.
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
 
