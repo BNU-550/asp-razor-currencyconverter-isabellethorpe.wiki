@@ -50,7 +50,7 @@ Provide evidence for the following in the form of screenshots:
 
 -	Student statistics page
 
-<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Enrollment%20Stats.JPG" width="600"/>
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Enrollment%20Statistics.JPG" width="600"/>
 
 
 [Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
