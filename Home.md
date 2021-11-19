@@ -8,6 +8,6 @@
 
 [Logbook4 - Software Tools](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook4-(Software-Tools))
 
-[Logbook5 - Contoso MVC Cont.](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook5)
+[Logbook5 - Contoso MVC Cont.](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook5-(Contoso-MVC-cont.))
 
 
