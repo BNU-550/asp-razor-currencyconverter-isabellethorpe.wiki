@@ -31,6 +31,9 @@ We use the Bind attribute protects against over-posting in create scenarios. The
 
 An alternative way to prevent overposting that's preferred by many developers is to use view models rather than entity classes with model binding. Include only the properties you want to update in the view model.
 
+https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/
+https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0
+
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
