@@ -12,18 +12,33 @@ Provide evidence of the following in the form of screenshots:
 Migrations:
 -	Database successfully dropped
 -	Initial migration successfully created
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/DataBase%20dropped.JPG
+" width="600"/>
+
 -	Remove the EnsureCreated() option and show that the app still runs successfully
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Removed%20EnsureCreated.JPG" width="600"/>
+
+
 
 Complex data model:
 -	Demonstrate the addition of data annotations on the model
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Customise%20Data%20Model.JPG" width="600"/>
+
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
 -	Show client-side validation working on the Create New Student page
--	Successfully create and apply a new database migration
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/User%20Validation%20on%20fields.JPG" width="600"/>
+
+-	Successfully create and apply a new database migration 
 -	Update existing entities and create all new entities specified in tutorial
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Initial%20Database.JPG" width="600"/>
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+[Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
 
 /////
 
