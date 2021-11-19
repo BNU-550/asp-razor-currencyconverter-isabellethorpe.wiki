@@ -53,4 +53,4 @@ Provide evidence for the following in the form of screenshots:
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Enrollment%20Stats.JPG" width="600"/>
 
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
