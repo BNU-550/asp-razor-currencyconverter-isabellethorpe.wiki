@@ -10,11 +10,13 @@ Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
 Provide evidence of the following in the form of screenshots:
 
 ### Migrations:
--	Database successfully dropped
+
 -	Initial migration successfully created
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/InitialCreate.JPG
 " width="600"/>
+
+-	Database successfully dropped
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/DataBase%20dropped.JPG
 " width="600"/>
