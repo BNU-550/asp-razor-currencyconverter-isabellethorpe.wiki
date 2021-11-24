@@ -13,8 +13,14 @@ Provide evidence of the following in the form of screenshots:
 -	Database successfully dropped
 -	Initial migration successfully created
 
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/InitialCreate.JPG
+" width="600"/>
+
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/DataBase%20dropped.JPG
 " width="600"/>
+
+
+
 
 -	Remove the EnsureCreated() option and show that the app still runs successfully
 
