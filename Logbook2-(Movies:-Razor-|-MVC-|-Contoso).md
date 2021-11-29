@@ -71,6 +71,7 @@ _Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:_
 _ASP.NET Core 5.0 MVC Contoso Tutorial _
 
 Provide suitable evidence in the form of screenshots that you have:
+
 5. Successfully setup the ASP.NET core web app
 6. Configured a model
 7. Scaffolded the model 
@@ -88,10 +89,7 @@ Screenshot your code and working UI where appropriate
 
 _Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?_
 
-Entity Framework helps to reduce development time and development cost.
-It provides auto-generated code and allows developers to visually design models and mapping of databases.
-It allows easy mapping of Business Objects.
-It helps to perform fast CRUD operations in .NET Applications, which direct database querying does not have. ParTech Media (2020)
+Entity Framework helps to reduce development time and development cost. It provides auto-generated code and allows developers to visually design models and mapping of databases. It allows easy mapping of Business Objects. It helps to perform fast CRUD operations in .NET Applications, which direct database querying does not have. ParTech Media (2020)
 
 
 ## Question 6 (6 marks)
