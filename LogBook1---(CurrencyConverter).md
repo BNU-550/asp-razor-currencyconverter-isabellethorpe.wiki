@@ -92,4 +92,6 @@ Specifically, within ASP.NET Core, you use Razor pages. A Razor Page is very sim
 Brind, M. (2019). _Razor Pages the Natural Successor to WebForms._ [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
 <br>
 
+### References
+
 Guevara, W. (2020). _Should you still be using ASP.NET Web Forms in 2021?_ [online] ThatSoftwareDude.com. Available at: https://www.thatsoftwaredude.com/content/10371/should-you-still-be-using-aspnet-web-forms-in-2021 [Accessed 13 Oct. 2021].
