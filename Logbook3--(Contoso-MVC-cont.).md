@@ -15,7 +15,7 @@ Modify the Student Details page so that it shows the student details together wi
 their enrolled course details on the one page/view
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Showing%20Related%20Data.JPG" width="600"/>
-
+<br>
 [Code for Student Details](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Views/Students/Details.cshtml)
 
 ## Task 3 (4 marks) Overposting
@@ -26,13 +26,9 @@ Overposting is when a post to a Secret form value occurs. This is unwanted as yo
 
 This would then update the field in your database to something unwanted. This unwanted data can be used to modify state on the server. For example, a malicious user can set an IsAdmin field to true, even though you didn't render a form field for it. The model binder will dutifully bind the value to the request.
 
-We use the Bind attribute protects against over-posting in create scenarios. The Bind attribute limits the fields that the model binder uses when it creates an instance. You can prevent overposting in edit scenarios by reading the entity from the database first and then calling TryUpdateModel, passing in an explicit allowed properties list.
+We use the Bind attribute protects against over-posting in create scenarios. The Bind attribute limits the fields that the model binder uses when it creates an instance. You can prevent overposting in edit scenarios by reading the entity from the database first and then calling TryUpdateModel, passing in an explicit allowed properties list. (Lock, 2020)
 
-An alternative way to prevent overposting that's preferred by many developers is to use view models rather than entity classes with model binding. Include only the properties you want to update in the view model.
-
-https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/
-https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0
-
+An alternative way to prevent overposting that's preferred by many developers is to use view models rather than entity classes with model binding. Include only the properties you want to update in the view model. (Rick-Anderson, 2021)
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
@@ -54,3 +50,10 @@ Provide evidence for the following in the form of screenshots:
 
 
 [Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
+
+
+### References
+
+Lock, A. (2020). Preventing mass assignment or over posting with Razor Pages in ASP.NET Core. [online] Andrew Lock | .NET Escapades. Available at: https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/ [Accessed 15 Oct. 2021].
+
+Rick-Anderson (2021). _Tutorial: Implement CRUD Functionality - ASP.NET MVC with EF Core._ [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0 [Accessed Oct. 15AD].
