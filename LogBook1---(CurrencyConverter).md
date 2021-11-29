@@ -87,11 +87,9 @@ When Microsoft launched .NET Core in 2016, they provided a lighter weight framew
 
 Specifically, within ASP.NET Core, you use Razor pages. A Razor Page is very similar to the “view” component of ASP.NET MVC The Razor Pages framework provides the developer with full control over rendered HTML. And you do not need to have any knowledge or understanding of MVC to work with Razor Pages.
 <br>
-<br>
-
-Brind, M. (2019). _Razor Pages the Natural Successor to WebForms._ [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
-<br>
 
 ### References
+
+Brind, M. (2019). _Razor Pages the Natural Successor to WebForms._ [online] Telerik. Available at: https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms [Accessed 13 Oct. 2021].
 
 Guevara, W. (2020). _Should you still be using ASP.NET Web Forms in 2021?_ [online] ThatSoftwareDude.com. Available at: https://www.thatsoftwaredude.com/content/10371/should-you-still-be-using-aspnet-web-forms-in-2021 [Accessed 13 Oct. 2021].
