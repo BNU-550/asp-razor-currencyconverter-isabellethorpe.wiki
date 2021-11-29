@@ -2,11 +2,11 @@
 
 ## Task 1 Razor Pages Movies (8 Marks)
 
-Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:
+_Complete Step 1-3 of the ASP.NET Core Razor Pages Movies tutorial here:_
 
-ASP.NET Core 5.0 Razor Pages Movies Tutorial
+_ASP.NET Core 5.0 Razor Pages Movies Tutorial_
 
-Name can be seen in footer
+* Name can be seen in footer
 
 1. Successfully created a Razor Pages App
 2. Added a model
@@ -24,9 +24,9 @@ Name can be seen in footer
  
 ## Task 2 MVC Movies (8 Marks)
 
-Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
+_Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:_
 
-ASP.NET Core 5.0 MVC Movies Tutorial
+_ASP.NET Core 5.0 MVC Movies Tutorial_
 
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
@@ -45,9 +45,9 @@ Screenshot your code and working UI where appropriate
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
-Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
+_Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:_
 
-ASP.NET Core 5.0 Razor Pages Contoso Tutorial 
+_ASP.NET Core 5.0 Razor Pages Contoso Tutorial _
 
 Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
@@ -66,9 +66,9 @@ Screenshot your code and working UI where appropriate
 
 ## Task 4 MVC Contoso (10 marks)
 
-Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
+_Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:_
 
-ASP.NET Core 5.0 MVC Contoso Tutorial 
+_ASP.NET Core 5.0 MVC Contoso Tutorial _
 
 Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
@@ -86,7 +86,7 @@ Screenshot your code and working UI where appropriate
 
 ## Question 5 (1 mark)
 
-Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
+_Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?_
 
 Entity Framework helps to reduce development time and development cost.
 It provides auto-generated code and allows developers to visually design models and mapping of databases.
@@ -96,10 +96,11 @@ It helps to perform fast CRUD operations in .NET Applications, which direct data
 
 ## Question 6 (6 marks)
 
-Research the following concepts and explain in your own words what they are and how they differ from each other 
-- Database First
-- Model First
-- Code First
+_Research the following concepts and explain in your own words what they are and how they differ from each other _
+
+_- Database First_
+_- Model First_
+_- Code First_
 
 •	Database First
 
@@ -117,7 +118,7 @@ EF designer only works with Database First and Model First. Project dependent, i
 
 ## Question 7 (2 mark): 
 
-Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
+_Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?_
 
 In ASP.NET Razor pages we are writing our code first and implementing EF to create the database from our code. 
 <br>
