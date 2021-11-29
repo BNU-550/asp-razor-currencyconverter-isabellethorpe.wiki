@@ -91,9 +91,8 @@ Explain one benefit of using the Entity Framework (EF) approach instead of direc
 Entity Framework helps to reduce development time and development cost.
 It provides auto-generated code and allows developers to visually design models and mapping of databases.
 It allows easy mapping of Business Objects.
-It helps to perform fast CRUD operations in .NET Applications, which direct database querying does not have.
+It helps to perform fast CRUD operations in .NET Applications, which direct database querying does not have. ParTech Media (2020)
 
-https://www.partech.nl/nl/publicaties/2020/11/introduction-to-entity-framework#
 
 ## Question 6 (6 marks)
 
@@ -113,13 +112,16 @@ Creating a model first in an edmx. File using EF. This file stores model and map
 •	Code First
 
 Code your own classes and properties first that correspond to tables and columns. You can use your code to create the database using code first migrations to automate the process producing the database. Migrations also allow you to update the synchronisation of your database schema changes when your data model changes. You can choose code first for new development unless you want to use a graphical designer to model database objects and relationships. 
-EF designer only works with Database First and Model First. Project dependent, it may be better suited to avoid Entity Framework designer (code first). This could be if you need more control of your project/ database.
+EF designer only works with Database First and Model First. Project dependent, it may be better suited to avoid Entity Framework designer (code first). This could be if you need more control of your project/ database. (ajcvickers, 2020)
 
-
-(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
 In ASP.NET Razor pages we are writing our code first and implementing EF to create the database from our code. 
+
+
+ParTech Media (2020). _Introduction to Entity Framework_. [online] www.partech.nl. Available at: https://www.partech.nl/nl/publicaties/2020/11/introduction-to-entity-framework# [Accessed 20 Oct. 2021].
+
+ajcvickers (2020). _Creating a Model - EF6._ [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/ef/ef6/modeling/ [Accessed 20 Oct. 2021].
