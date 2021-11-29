@@ -1,6 +1,6 @@
 ## CO550 | Web Applications | Isabelle Thorpe | 22031922
 
-[Logbook1 - CurrencyConverter](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/LogBook-1---(Currency-Converter))
+[Logbook1 - CurrencyConverter](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/LogBook1---(CurrencyConverter))
 
 [Logbook2 - Movies: Razor | MVC | Contoso](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/wiki/Logbook2-(Movies:-Razor-%7C-MVC-%7C-Contoso))
 
