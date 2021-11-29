@@ -68,7 +68,7 @@ Screenshot your code and working UI where appropriate
 
 _Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:_
 
-_ASP.NET Core 5.0 MVC Contoso Tutorial _
+_ASP.NET Core 5.0 MVC Contoso Tutorial_
 
 Provide suitable evidence in the form of screenshots that you have:
 
@@ -94,21 +94,22 @@ Entity Framework helps to reduce development time and development cost. It provi
 
 ## Question 6 (6 marks)
 
-_Research the following concepts and explain in your own words what they are and how they differ from each other _
+_Research the following concepts and explain in your own words what they are and how they differ from each other_
 
 _- Database First_
 _- Model First_
 _- Code First_
+<br>
 
-•	Database First
+•	**Database First**
 
 Database first allows you to use Entity Framework (EF). EF designer provides an interface by generating a data model from the classes and properties which correspond to existing database objects such as tables and columns.
 
-•	Model First
+•	**Model First**
 
 Creating a model first in an edmx. File using EF. This file stores model and mapping information. This works if you don’t have a database yet. The EF designer generates statements to create the database.
 
-•	Code First
+•	**Code First**
 
 Code your own classes and properties first that correspond to tables and columns. You can use your code to create the database using code first migrations to automate the process producing the database. Migrations also allow you to update the synchronisation of your database schema changes when your data model changes. You can choose code first for new development unless you want to use a graphical designer to model database objects and relationships. 
 EF designer only works with Database First and Model First. Project dependent, it may be better suited to avoid Entity Framework designer (code first). This could be if you need more control of your project/ database. (ajcvickers, 2020)
