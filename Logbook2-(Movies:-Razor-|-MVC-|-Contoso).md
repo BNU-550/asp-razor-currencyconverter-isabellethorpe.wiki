@@ -47,7 +47,7 @@ Screenshot your code and working UI where appropriate
 
 _Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:_
 
-_ASP.NET Core 5.0 Razor Pages Contoso Tutorial _
+_ASP.NET Core 5.0 Razor Pages Contoso Tutorial_
 
 Provide suitable evidence in the form of screenshots that you have:
 5. Successfully setup the ASP.NET core web app
