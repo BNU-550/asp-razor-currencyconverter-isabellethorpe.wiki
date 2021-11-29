@@ -120,7 +120,9 @@ EF designer only works with Database First and Model First. Project dependent, i
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
 In ASP.NET Razor pages we are writing our code first and implementing EF to create the database from our code. 
+<br>
 
+### References
 
 ParTech Media (2020). _Introduction to Entity Framework_. [online] www.partech.nl. Available at: https://www.partech.nl/nl/publicaties/2020/11/introduction-to-entity-framework# [Accessed 20 Oct. 2021].
 
