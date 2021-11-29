@@ -50,9 +50,10 @@ _Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:_
 _ASP.NET Core 5.0 Razor Pages Contoso Tutorial_
 
 Provide suitable evidence in the form of screenshots that you have:
+
 5. Successfully setup the ASP.NET core web app
 6. Configured a model
-7. Scaffolded the model 
+7. Scaffolded the model
 8. Initialised a database and seeded the database
 
 Use test data where the first five student names are people you know.
@@ -96,9 +97,11 @@ Entity Framework helps to reduce development time and development cost. It provi
 
 _Research the following concepts and explain in your own words what they are and how they differ from each other_
 
-_- Database First_
-_- Model First_
-_- Code First_
+* Database First
+* Model First
+* Code First
+
+
 <br>
 
 •	**Database First**
