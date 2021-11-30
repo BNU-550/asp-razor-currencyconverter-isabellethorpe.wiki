@@ -2,6 +2,12 @@
 
 ## Task 1 (18 marks) – Tutorial Work
 
+## Background 
+
+Continue Contoso MVC by dropping the database, recreating the database seeded with new data and applying a new migration (using the “Drop and Re-create database” approach).
+
+***
+
 _Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:_
 
 •	Migrations
