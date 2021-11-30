@@ -1,14 +1,13 @@
 # ASP.Net Software Tools
 
-## Question 1 (12 marks) – Explain Git
+## Question 1 (12 marks) – _Explain Git_
+
 _1. What is it?_
 _2. What is commit, push and pull_
 _3. What is clone_
 _4. What is branching_
 _5. What is a pull request_
 _6. What is an Issue_
-
-<br>
 
 1. Git is a distributed version control system.
 
