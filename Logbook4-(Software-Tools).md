@@ -75,7 +75,7 @@ _c) Can you use C# code in your Views? (yes/no – and then explain)_
 
 _d) Explain the MVVM design pattern used by Razor Pages_
 
-<br>
+***
 
 ### **a)**
 
