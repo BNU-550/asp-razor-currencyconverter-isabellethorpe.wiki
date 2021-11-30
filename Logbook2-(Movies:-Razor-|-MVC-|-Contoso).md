@@ -130,7 +130,6 @@ In ASP.NET Razor pages we are writing our code first and implementing EF to crea
 
 ### References
 
-ParTech Media (2020). _Introduction to Entity Framework_. [online] www.partech.nl. Available at: https://www.partech.nl/nl/publicaties/2020/11/introduction-to-entity-framework# [Accessed 20 Oct. 2021].
-
 ajcvickers (2020). _Creating a Model - EF6._ [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/ef/ef6/modeling/ [Accessed 20 Oct. 2021].
-***
+
+ParTech Media (2020). _Introduction to Entity Framework_. [online] www.partech.nl. Available at: https://www.partech.nl/nl/publicaties/2020/11/introduction-to-entity-framework# [Accessed 20 Oct. 2021].
