@@ -68,14 +68,16 @@ https://www.codeproject.com/Questions/1120445/Public-actionresult-details-int-Id
 ## Question 6 (8 marks) – _demonstrate your understanding of MVC_
 
 _a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm._
+
 _b) Where should your business logic predominantly reside (Models, Views, or Controllers)?_
+
 _c) Can you use C# code in your Views? (yes/no – and then explain)_
+
 _d) Explain the MVVM design pattern used by Razor Pages_
 
 <br>
 
-**a)**
-### Controllers: 
+### **a)** Controllers: 
 
 •	Is responsible for controlling the way that a user interacts with an MVC application
 
@@ -105,9 +107,9 @@ _d) Explain the MVVM design pattern used by Razor Pages_
 
 •	In general, you should strive for fat models and skinny controllers
 
-**b)** Business logic should be contained within models
+### **b)** Business logic should be contained within models
 
-**c)** Views can also be deemed as pages. A view is an HTML template with embedded Razor markup. Razor markup is code that interacts with HTML markup to produce a webpage that's sent to the client.
+### **c)** Views can also be deemed as pages. A view is an HTML template with embedded Razor markup. Razor markup is code that interacts with HTML markup to produce a webpage that's sent to the client.
 
 In ASP.NET Core MVC, views are .cshtml files that use the C# programming language in Razor markup. Usually, view files are grouped into folders named for each of the app's controllers. 
 
@@ -115,7 +117,7 @@ In ASP.NET Core Razor Pages, the C# is kept "behind" the page.
 
 https://docs.microsoft.com/en-us/aspnet/core/mvc/views/overview?view=aspnetcore-5.0
 
-**d)** Model-View-ViewModel (MVVM) is a structural design pattern that separates objects into three distinct groups:
+### **d)** Model-View-ViewModel (MVVM) is a structural design pattern that separates objects into three distinct groups:
 
 Models hold application data. They’re usually structs or simple classes.
 Views display visual elements and controls on the screen. They’re typically subclasses of UIView.
