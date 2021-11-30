@@ -59,7 +59,7 @@ _Provide evidence for the following in the form of screenshots:_
 
 ### References
 
-Lock, A. (2020). Preventing mass assignment or over posting with Razor Pages in ASP.NET Core. [online] Andrew Lock | .NET Escapades. Available at: https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/ [Accessed 15 Oct. 2021].
+Lock, A. (2020). _Preventing mass assignment or over posting with Razor Pages in ASP.NET Core._ [online] Andrew Lock | .NET Escapades. Available at: https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/ [Accessed 15 Oct. 2021].
 
 Rick-Anderson (2021). _Tutorial: Implement CRUD Functionality - ASP.NET MVC with EF Core._ [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0 [Accessed Oct. 15AD].
 ***
