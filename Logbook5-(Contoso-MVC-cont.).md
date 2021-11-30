@@ -11,6 +11,7 @@ Continue Contoso MVC by dropping the database, recreating the database seeded wi
 _Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:_
 
 •	Migrations
+
 •	Create a complex data model
 
 _Provide evidence of the following in the form of screenshots:_
