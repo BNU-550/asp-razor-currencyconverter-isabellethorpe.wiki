@@ -96,6 +96,15 @@ _Screenshot your code and working UI where appropriate_
 
 ***
 
+## Evaluation
+
+1. Extension: Styling on table and buttons
+2. Improvement: Offer to search a movie
+4. Improvement: Could add ascending or descending by title etc
+5. Improvement: If there were many movies, pages would be useful
+
+***
+
 ## Question 5 (1 mark)
 
 _Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?_
