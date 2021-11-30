@@ -4,7 +4,7 @@
 
 ## Background
 
-Create two different apps with razor pages and MVC that allows a user to add a movie including the title, release data, genre and price to a database. The user will be able to view the details of the individual movies, and edit or delete them if they wish to.
+Create two different apps with razor pages and MVC that allows a user to add a movie including the title, release date, genre and price to a database. The user will be able to view the details of the individual movies, and edit or delete them if they wish to.
 
 ***
 
