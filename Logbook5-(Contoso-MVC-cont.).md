@@ -2,12 +2,12 @@
 
 ## Task 1 (18 marks) – Tutorial Work
 
-Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
+_Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:_
 
 •	Migrations
 •	Create a complex data model
 
-Provide evidence of the following in the form of screenshots:
+_Provide evidence of the following in the form of screenshots:_
 
 ### Migrations:
 
@@ -45,8 +45,9 @@ Provide evidence of the following in the form of screenshots:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Initial%20Database.JPG" width="600"/>
+<br>
 
-[Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
+### [**Code**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
 
 /////
 Derek says to 
