@@ -9,46 +9,52 @@ _Create a simple Razor Pages script that lets a user enter their name and email 
 _Make sure that your form can only accept a valid email address, and displays a suitable error message if no name_
 _is entered._ 
 
-https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/Index.cshtml 
-
 <p float="left">
-Initial Page including styled placeholders <br>
+* Initial Page including styled placeholders <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Initial%20Page.png" width="300"/>
 
-Name input validation <br>
+* Name input validation <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Sign%20in%20name%20Validation.png" width="300"/>
 
-Email Validation <br>
+* Email Validation <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Email%20%40%20validation.png" width="300"/>
 
-Before registration <br>
+* Before registration <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Sign%20in%20before%20press%20register.png" width="300"/>
 
-After registration with user feedback, successful registration <br>
+* After registration with user feedback, successful registration <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/User%20feed%20back%2C%20successful%20register.png" width="300"/>
 </p>
+<br>
+
+## [**Code for Index.cshtml**](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/Index.cshtml)
+
+***
 
 ## Task 2 (4 marks)
 
 _Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script._ 
 
-https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/CurrencyConverter.cshtml
-
 <p float="left">
-Initial Page <br>
+* Initial Page <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Currency%20Converter%20page.png" width="300"/>
 
-Validation for numeric field <br>
+* Validation for numeric field <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Validation%20for%20numeric%20field%20.png" width="300"/>
 
-Validation for negative numeric <br>
+* Validation for negative numeric <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Validation%20for%20negative%20number.png" width="300"/>
 
-User feedback, successful conversion <br>
+* User feedback, successful conversion <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/User%20feedback%2C%20successful%20conversion.png" width="300"/>
 </p>
 
-##Black Box Testing for Currency Converter Page
+## [**Code for CurrencyConverter.cshtml**](https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/CurrencyConverter.cshtml)
+
+***
+
+## Black Box Testing for Currency Converter Page
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Invalid number | USD = -1 | Error Message | Error Message | Error Message: "Please enter a number above 0" |
