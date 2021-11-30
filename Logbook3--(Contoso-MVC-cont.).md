@@ -1,6 +1,12 @@
 # ASP.Net Web Applications
 ## Task 1 (4 marks) Scaffolding
- 
+
+## Background
+
+Continuing Contoso MVC to have a student details page which allows the user to see individual students enrolment date, course title and course grade. Furthermore, on the Student Index page, the user can now search for specific students through both the search bar, or page by page. The user can decide how they would like to view the Student Index list from either alphabetically by last name ascending/descending or enrolment date ascending/descending. A statistics page has also been added.
+
+***
+
 _Research and explain what ASP.NET Scaffolding is and why it is useful_
 
 Scaffolding is a technique used by many MVC frameworks like ASP.NET, to generate code for basic CRUD (create, read, update, and delete) operations against your database effectively. Further you can edit or customize this auto generated code according to your need.
