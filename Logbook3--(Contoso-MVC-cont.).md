@@ -1,7 +1,7 @@
 # ASP.Net Web Applications
 ## Task 1 (4 marks) Scaffolding
  
-Research and explain what ASP.NET Scaffolding is and why it is useful
+_Research and explain what ASP.NET Scaffolding is and why it is useful_
 
 Scaffolding is a technique used by many MVC frameworks like ASP.NET, to generate code for basic CRUD (create, read, update, and delete) operations against your database effectively. Further you can edit or customize this auto generated code according to your need.
 
@@ -11,8 +11,8 @@ Scaffolding consists of page templates, entity page templates, field page templa
 
 ## Task 2 (8 marks) – Showing Related Data
 
-Modify the Student Details page so that it shows the student details together with
-their enrolled course details on the one page/view
+_Modify the Student Details page so that it shows the student details together with_
+_their enrolled course details on the one page/view_
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Showing%20Related%20Data.JPG" width="600"/>
 <br>
@@ -20,7 +20,7 @@ their enrolled course details on the one page/view
 
 ## Task 3 (4 marks) Overposting
 
-Explain what over posting is and how to protect against it.
+_Explain what over posting is and how to protect against it._
 
 Overposting is when a post to a Secret form value occurs. This is unwanted as you don't want the web page to set the Secret property. This could be done by a hacker using a tool such as fiddler. Without the Bind attribute limiting the fields that the model binder uses when it creates an instance, the model binder would pick up on that/a Secret value and use it to create the instance which the hacker specified.
 
@@ -32,9 +32,9 @@ An alternative way to prevent overposting that's preferred by many developers is
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
-Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages) - MVC chosen
+_Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages) - MVC chosen_
 
-Provide evidence for the following in the form of screenshots:
+_Provide evidence for the following in the form of screenshots:_
 
 -	Sorting students (by last name)
 
