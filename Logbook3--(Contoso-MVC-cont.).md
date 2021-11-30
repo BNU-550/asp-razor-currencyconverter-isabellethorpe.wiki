@@ -17,7 +17,7 @@ _their enrolled course details on the one page/view_
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Showing%20Related%20Data.JPG" width="600"/>
 <br>
 
-[### Code for Student Details](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Views/Students/Details.cshtml)
+### [**Code for Student Details**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Views/Students/Details.cshtml)
 
 ## Task 3 (4 marks) Overposting
 
