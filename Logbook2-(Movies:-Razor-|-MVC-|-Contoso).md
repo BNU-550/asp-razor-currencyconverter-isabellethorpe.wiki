@@ -51,8 +51,11 @@ _ASP.NET Core 5.0 Razor Pages Contoso Tutorial_
 _Provide suitable evidence in the form of screenshots that you have:_
 
 _5. Successfully setup the ASP.NET core web app_
+
 _6. Configured a model_
+
 _7. Scaffolded the model_
+
 _8. Initialised a database and seeded the database_
 
 _Use test data where the first five student names are people you know._
