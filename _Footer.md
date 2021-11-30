@@ -1,1 +1,1 @@
-**Isabelle Thorpe 22031922** | **CO550 Web Applications** | _I hope you've enjoyed my little wiki_
+CO550 Web Applications **|** Isabelle Thorpe 22031922 **|** _I hope you've enjoyed my little wiki_
