@@ -1,14 +1,15 @@
 # ASP.Net Software Tools
 
 ## Question 1 (12 marks) – Explain Git
-1. What is it?
-2. What is commit, push and pull
-3. What is clone
-4. What is branching
-5. What is a pull request
-6. What is an Issue
+_1. What is it?_
+_2. What is commit, push and pull_
+_3. What is clone_
+_4. What is branching_
+_5. What is a pull request_
+_6. What is an Issue_
 
 <br>
+
 1. Git is a distributed version control system.
 
 2. You can commit your work (save the current version), and then push it up to your repository (from your local device to online). There you can have many versions saved of your work with commit messages to allow you to know which version is which. This means if we make a mistake we are able to find previously saved versions of our work. You can pull a version to your local repo or online. You pull your updates from local drive or online repo.
@@ -26,14 +27,14 @@ https://docs.microsoft.com/en-us/devops/develop/git/what-is-git
 
 https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues
 
-## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
+## Question 2 (2 marks) – _Explain what code “minification” is and why it is useful._ 
 
 Minification is the process of minimising code and markup in your web pages and script files. It’s one of the main methods used to reduce load times and bandwidth usage on websites. Minification dramatically improves site speed and accessibility, directly translating into a better user experience. It’s also beneficial to users accessing your website through a limited data plan and who would like to save on their bandwidth usage while surfing the web.
 
 https://www.imperva.com/learn/performance/minification/
 
-## Question 3 (4 marks) – Explain what Bootstrap is 
-Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+## Question 3 (4 marks) – _Explain what Bootstrap is_ 
+_Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?_
 
 Bootstrap is a potent front-end framework used to create modern websites and web apps. It’s open-source and free to use, yet features numerous HTML and CSS templates for UI interface elements such as buttons and forms. Bootstrap also supports JavaScript extensions.
 
@@ -44,8 +45,8 @@ Bootstrap is great for creating layouts, as its responsive CSS is designed to co
 https://www.toptal.com/front-end/what-is-bootstrap-a-short-tutorial-on-the-what-why-and-how
 https://getbootstrap.com/docs/4.0/layout/grid/
 
-## Question 4 (2 mark) – User Sign Up and Login
-Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
+## Question 4 (2 mark) – _User Sign Up and Login_
+_Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?_
 
 With ASP.NET you can use "Identity" which is an API that supports login functionality in ASP.NET Core MVC web application. Login information will be saved in identity. Identity can also be configured to use the SQL Server database. ASP.NET Core provides many tools and libraries to secure your apps including built-in identity providers, making sign up and login in a lot more secure than building your own, not to mention a lot less time consuming.
 
@@ -53,7 +54,7 @@ https://www.freecodespot.com/blog/asp-net-core-identity/
 
 https://docs.microsoft.com/en-us/aspnet/core/security/?view=aspnetcore-5.0
 
-## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
+## Question 5 (2 marks) – _What does the question mark (?) in the following method declaration mean?_
 
 ```java
 {
@@ -65,15 +66,16 @@ You are creating a nullable integer - one which can contain the same range of va
 
 https://www.codeproject.com/Questions/1120445/Public-actionresult-details-int-Id-what-is-purpose
 
-## Question 6 (8 marks) – demonstrate your understanding of MVC
+## Question 6 (8 marks) – _demonstrate your understanding of MVC_
 
-a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
-b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
-c) Can you use C# code in your Views? (yes/no – and then explain)
-d) Explain the MVVM design pattern used by Razor Pages
+_a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm._
+_b) Where should your business logic predominantly reside (Models, Views, or Controllers)?_
+_c) Can you use C# code in your Views? (yes/no – and then explain)_
+_d) Explain the MVVM design pattern used by Razor Pages_
+
 <br>
 
-a)
+**a)**
 ### Controllers: 
 
 •	Is responsible for controlling the way that a user interacts with an MVC application
@@ -104,9 +106,9 @@ a)
 
 •	In general, you should strive for fat models and skinny controllers
 
-b) Business logic should be contained within models
+**b)** Business logic should be contained within models
 
-c) Views can also be deemed as pages. A view is an HTML template with embedded Razor markup. Razor markup is code that interacts with HTML markup to produce a webpage that's sent to the client.
+**c)** Views can also be deemed as pages. A view is an HTML template with embedded Razor markup. Razor markup is code that interacts with HTML markup to produce a webpage that's sent to the client.
 
 In ASP.NET Core MVC, views are .cshtml files that use the C# programming language in Razor markup. Usually, view files are grouped into folders named for each of the app's controllers. 
 
@@ -114,7 +116,7 @@ In ASP.NET Core Razor Pages, the C# is kept "behind" the page.
 
 https://docs.microsoft.com/en-us/aspnet/core/mvc/views/overview?view=aspnetcore-5.0
 
-d) Model-View-ViewModel (MVVM) is a structural design pattern that separates objects into three distinct groups:
+**d)** Model-View-ViewModel (MVVM) is a structural design pattern that separates objects into three distinct groups:
 
 Models hold application data. They’re usually structs or simple classes.
 Views display visual elements and controls on the screen. They’re typically subclasses of UIView.
@@ -128,4 +130,4 @@ https://stackoverflow.com/questions/55100912/wpf-mvvm-vs-razor-page-mvvm
 
 https://www.raywenderlich.com/books/design-patterns-by-tutorials
 
-
+### References
