@@ -10,6 +10,7 @@ _Make sure that your form can only accept a valid email address, and displays a 
 _is entered._ 
 
 <p float="left">
+
 * Initial Page including styled placeholders <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Initial%20Page.png" width="300"/>
 
@@ -36,6 +37,7 @@ _is entered._
 _Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script._ 
 
 <p float="left">
+
 * Initial Page <br>
 <img src="https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/SS's%20currency%20converter%20/Currency%20Converter%20page.png" width="300"/>
 
@@ -68,6 +70,8 @@ _Implement a simple currency convertor script using Razor Pages.  You may hard-c
 3. Improvement: Offering the user a drop-down list of currencies
 4. Improvement: Using the live currency exchange rate instead of hardcoding
 5. Improvement: Display the exchange rate used
+
+***
 
 ## Question 3 (2 markS)
 
