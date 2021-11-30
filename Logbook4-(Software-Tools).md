@@ -2,12 +2,12 @@
 
 ## Question 1 (12 marks) – _Explain Git_
 
-_1. What is it?_
-_2. What is commit, push and pull_
-_3. What is clone_
-_4. What is branching_
-_5. What is a pull request_
-_6. What is an Issue_
+1. _What is it?_
+2. _What is commit, push and pull_
+3. _What is clone_
+4. _What is branching_
+5. _What is a pull request_
+6. _What is an Issue_
 
 1. Git is a distributed version control system.
 
