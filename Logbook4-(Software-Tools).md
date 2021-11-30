@@ -122,9 +122,10 @@ MVVM pattern in Razor Pages has the code-behind as the ViewModel and is tightly 
 ### References
 
 Bacingar, T. (2015). _What is Bootstrap? A Short Bootstrap Tutorial on the What, Why, and How._ [online] Toptal Engineering Blog. Available at: https://www.toptal.com/front-end/what-is-bootstrap-a-short-tutorial-on-the-what-why-and-how [Accessed 21 Oct. 2021].
-GitHub (2021). About issues. [online] GitHub Docs. Available at: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues [Accessed 21 Oct. 2021].
 
 Baquero, R. (2021). _ASP.NET Login and Registration using Identity._ [online] FreeCode Spot. Available at: https://www.freecodespot.com/blog/asp-net-core-identity/ [Accessed 21 Oct. 2021].
+
+GitHub (2021). About issues. [online] GitHub Docs. Available at: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues [Accessed 21 Oct. 2021].
 
 Greene, J. (2021). _Design Patterns by Tutorials, Chapter 3: Model-View-Controller Pattern_. [online] raywenderlich.com. Available at: https://www.raywenderlich.com/books/design-patterns-by-tutorials/v3.0/chapters/3-model-view-controller-pattern [Accessed 21 Oct. 2021].
 
