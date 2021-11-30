@@ -48,6 +48,16 @@ _Screenshot your code and working UI where appropriate_
 
 ***
 
+## Evaluation
+
+1. Extension: Styling on table and buttons
+2. Improvement: Offer to search a movie
+3. Improvement: More test data, could have been implemented using DbInitialiser
+4. Improvement: Could add ascending or descending by title etc
+5. Improvement: If there were many movies, pages would be useful
+
+***
+
 ## Task 3 Razor Pages Contoso (10 marks)
 
 _Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:_
@@ -98,10 +108,9 @@ _Screenshot your code and working UI where appropriate_
 
 ## Evaluation
 
-1. Extension: Styling on table and buttons
-2. Improvement: Offer to search a movie
-4. Improvement: Could add ascending or descending by title etc
-5. Improvement: If there were many movies, pages would be useful
+1. Improvement: Add table and button styling
+2. Improvement: Remove time as it is 00:00:00 on each
+3. Improvement: Changed LastName to "Last Name" to make it more user friendly
 
 ***
 
