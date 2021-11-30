@@ -27,10 +27,10 @@ _ASP.NET Core 5.0 MVC Movies Tutorial_
 
 _Provide suitable evidence in the form of screenshots that you have:_
 
-_1. Created an MVC App_
-_2. Added and model_
-_3. Scaffolded a model_
-_4. Added your three favourite movies_
+1. Created an MVC App
+2. Added and model
+3. Scaffolded a model
+4. Added your three favourite movies
 
 _Screenshot your code and working UI where appropriate_
 
@@ -50,13 +50,10 @@ _ASP.NET Core 5.0 Razor Pages Contoso Tutorial_
 
 _Provide suitable evidence in the form of screenshots that you have:_
 
-_5. Successfully setup the ASP.NET core web app_
-
-_6. Configured a model_
-
-_7. Scaffolded the model_
-
-_8. Initialised a database and seeded the database_
+5. Successfully setup the ASP.NET core web app
+6. Configured a model
+7. Scaffolded the model
+8. Initialised a database and seeded the database
 
 _Use test data where the first five student names are people you know._
 
@@ -77,10 +74,10 @@ _ASP.NET Core 5.0 MVC Contoso Tutorial_
 
 _Provide suitable evidence in the form of screenshots that you have:_
 
-_5. Successfully setup the ASP.NET core web app_
-_6. Configured a model_
-_7. Scaffolded the model _
-_8. Initialised a database and seeded the database_ 
+5. Successfully setup the ASP.NET core web app
+6. Configured a model
+7. Scaffolded the model
+8. Initialised a database and seeded the database 
 
 _Use test data where the first five student names are people you know._
 
@@ -128,6 +125,8 @@ _Which of the approaches in question 3 are we using in the ASP.NET Razor Pages t
 
 In ASP.NET Razor pages we are writing our code first and implementing EF to create the database from our code. 
 <br>
+
+***
 
 ### References
 
