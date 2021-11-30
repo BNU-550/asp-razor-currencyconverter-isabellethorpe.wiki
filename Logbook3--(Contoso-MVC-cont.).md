@@ -3,7 +3,7 @@
 
 ## Background
 
-Continuing Contoso MVC to have a student details page which allows the user to see individual students enrolment date, course title and course grade. Furthermore, on the Student Index page, the user can now search for specific students through both the search bar, or page by page. The user can decide how they would like to view the Student Index list from either alphabetically by last name ascending/descending or enrolment date ascending/descending. A statistics page has also been added.
+Continuing Contoso MVC to have a student details page which allows the user to see individual students enrolment date, course title and course grade. Furthermore, on the Student Index page, the user can now search for specific students through both the search bar, or page by page. The user can decide how they would like to view the Student Index list from either alphabetically by last name ascending/descending or enrolment date ascending/descending. A statistics page has also been added for the number of students who enrolled on a specific date.
 
 ***
 
@@ -62,6 +62,15 @@ _Provide evidence for the following in the form of screenshots:_
 
 ***
 
+## Evaluation
+
+1. Extension: Added user friendly table (especially on enrolment statistics), and buttons
+2. Extension: Made Initial data more relevant to computing course in UK Made Initial data more relevant to computing course in UK
+3. Extension: Ensured column headings reflect user needs not database
+4. Improvement: Would be nice to be able to have a functioning Courses page
+5. Improvement: Proper navigation between pages
+
+***
 
 ### References
 
