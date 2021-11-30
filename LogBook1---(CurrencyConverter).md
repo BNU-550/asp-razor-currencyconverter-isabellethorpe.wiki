@@ -4,10 +4,10 @@ Logbook 1 (Unit 2) - Currency Converter - By Isabelle Thorpe
 
 ## Task 1 (4 marks)
 
-Create a simple Razor Pages script that lets a user enter their name and email address into input fields, press a button, and then a message which displays their name should appear. See Unit 2 slides for the relevant walkthrough. 
+_Create a simple Razor Pages script that lets a user enter their name and email address into input fields, press a button, and then a message which displays their name should appear. See Unit 2 slides for the relevant walkthrough._ 
 
-Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
-is entered. 
+_Make sure that your form can only accept a valid email address, and displays a suitable error message if no name_
+_is entered._ 
 
 https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/Index.cshtml 
 
@@ -30,7 +30,7 @@ After registration with user feedback, successful registration <br>
 
 ## Task 2 (4 marks)
 
-Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
+_Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script._ 
 
 https://github.com/BNU-550/asp-razor-currencyconverter-isabellethorpe/blob/main/RazorCurrencyConverter/RazorCurrencyConverter/Pages/CurrencyConverter.cshtml
 
@@ -65,19 +65,21 @@ User feedback, successful conversion <br>
 
 ## Question 3 (2 markS)
 
-<i>Explain the difference between client-side code and server-side code.</i>
+_Explain the difference between client-side code and server-side code._
 
-Client-Side Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.
+**Client-Side** Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.
 
-Server-Side code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.
+**Server-Side** code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.
 
 ## Question 4 (2 marks)
-<i>What is the purpose of a database in a web application?</i>
+
+_What is the purpose of a database in a web application?_
 
 A database is an organized collection of data stored and accessed electronically from a computer system therefore it is useful in web applications to be able to search, sort, filter, and present information based upon web requests from users. In the case of ASP scripts and .NET environment, you can retrieve, update, insert and delete records.
 
 ## Question 5 (4 marks)
-<i>Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)</i>
+
+_Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)_
 
 Although both ASP.NET Webforms and ASP.NET Core Razor are both frameworks, “Web Forms was never designed to support a loosely coupled approach to web development. The framework was primarily designed to emulate the desktop development experience as much as possible” (Brind, 2019). Furthermore, Web forms do not provide structure, markup, and server-side code are in two different files, this means if you want to add a data layer, you will have to build one yourself. Creating a data layer is time-consuming and costly. (Guevara, 2020)
 <br>
@@ -87,6 +89,8 @@ When Microsoft launched .NET Core in 2016, they provided a lighter weight framew
 
 Specifically, within ASP.NET Core, you use Razor pages. A Razor Page is very similar to the “view” component of ASP.NET MVC The Razor Pages framework provides the developer with full control over rendered HTML. And you do not need to have any knowledge or understanding of MVC to work with Razor Pages.
 <br>
+
+***
 
 ### References
 
