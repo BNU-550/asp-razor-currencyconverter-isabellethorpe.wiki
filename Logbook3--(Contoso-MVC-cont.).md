@@ -17,7 +17,9 @@ _their enrolled course details on the one page/view_
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Showing%20Related%20Data.JPG" width="600"/>
 <br>
 
-### [**Code for Student Details**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Views/Students/Details.cshtml)
+## [**Code for Student Details**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Views/Students/Details.cshtml)
+
+***
 
 ## Task 3 (4 marks) Overposting
 
@@ -48,9 +50,11 @@ _Provide evidence for the following in the form of screenshots:_
 -	Student statistics page
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Enrollment%20Statistics.JPG" width="600"/>
+<br>
 
+## [Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
 
-[Code](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
+***
 
 
 ### References
@@ -58,3 +62,4 @@ _Provide evidence for the following in the form of screenshots:_
 Lock, A. (2020). Preventing mass assignment or over posting with Razor Pages in ASP.NET Core. [online] Andrew Lock | .NET Escapades. Available at: https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/ [Accessed 15 Oct. 2021].
 
 Rick-Anderson (2021). _Tutorial: Implement CRUD Functionality - ASP.NET MVC with EF Core._ [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0 [Accessed Oct. 15AD].
+***
