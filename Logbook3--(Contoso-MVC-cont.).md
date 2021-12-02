@@ -60,8 +60,7 @@ _Provide evidence for the following in the form of screenshots:_
 
 ## [**Code for StudentsController.cs**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Controllers/StudentsController.cs)
 
-## [**Code for EnrollmentDateGroup.cs**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Models/EnrollmentDateGroup.cs
-)
+## [**Code for EnrollmentDateGroup.cs**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Models/EnrollmentDateGroup.cs)
 
 ***
 
