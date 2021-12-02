@@ -89,4 +89,4 @@ I also regret not having changed "Course" to "Modules" to reflect a UK education
 
 I ran into an issue towards the end of the tutorial whilst trying to build. The error message was "the entity type 'identityuserlogin<string>' requires a primary key to be defined". I fixed it by implementing " base.OnModelCreating(modelBuilder);" into the "OnModelCreating". The solution was found here: https://stackoverflow.com/questions/39798317/identityuserloginstring-requires-a-primary-key-to-be-defined-error-while-addi/39801779
 
-Overall I'm pleased to have taken the MVC to the "end" as it'll be useful for SnackShack. 
+Overall I'm pleased to have taken the application to the "end" as it'll be useful for SnackShack. 
