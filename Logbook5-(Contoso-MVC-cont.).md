@@ -40,6 +40,7 @@ _Provide evidence of the following in the form of screenshots:_
 
 -	Demonstrate the addition of data annotations on the model
 
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Data%20Annotations.JPG" width="600"/>
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Customise%20Data%20Model.JPG" width="600"/>
 
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
