@@ -58,7 +58,7 @@ _Provide evidence for the following in the form of screenshots:_
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Enrollment%20Statistics.JPG" width="600"/>
 <br>
 
-## [**Code**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe)
+## [**Code for StudentsController.cs**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Controllers/StudentsController.cs)
 
 ***
 
