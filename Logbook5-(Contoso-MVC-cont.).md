@@ -42,6 +42,10 @@ _Provide evidence of the following in the form of screenshots:_
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Data%20Annotations.JPG" width="600"/>
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Customise%20Data%20Model.JPG" width="600"/>
+<br>
+
+### [**Code for Student Data Annotations including use of regular expressions**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Models/Student.cs)
+
 
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
 
@@ -59,10 +63,15 @@ _Provide evidence of the following in the form of screenshots:_
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Added%20all%20new%20entities.jpg" width="600"/>
 
+### [**Code for models folder**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/tree/master/Models)
+
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Added%20Complex%20Data%20model.jpg" width="600"/>
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Dropped%20and%20updated%20new%20database.jpg" width="600"/>
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Complex%20Data%20Model%20Database%20.jpg" width="600"/>
+
+### [**Code for DbInitialiser**](https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/tree/master/Models)
 
 <br>
 
