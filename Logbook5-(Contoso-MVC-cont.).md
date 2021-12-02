@@ -81,4 +81,12 @@ _Provide evidence of the following in the form of screenshots:_
 
 ***
 
+## Evaluation
 
+Whilst completing the Microsoft tutorial I noticed code duplication for Instructor that could have been inherited had we created a Person entity that could have been either a student or an Instructor. I did not have time to rectify this but to note that is how I would have gone forward with it. 
+
+I also regret not having changed "Course" to "Modules" to reflect a UK education system but I did my best to break the courses down into relevant subjects. 
+
+I ran into an issue towards the end of the tutorial whilst trying to build. The error message was "the entity type 'identityuserlogin<string>' requires a primary key to be defined". I fixed it by implementing " base.OnModelCreating(modelBuilder);" into the "OnModelCreating". The solution was found here: https://stackoverflow.com/questions/39798317/identityuserloginstring-requires-a-primary-key-to-be-defined-error-while-addi/39801779
+
+Overall I'm pleased to have taken the MVC to the "end" as it'll be useful for SnackShack. 
