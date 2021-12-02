@@ -52,12 +52,17 @@ _Provide evidence of the following in the form of screenshots:_
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/User%20Validation%20on%20fields.JPG" width="600"/>
 
 -	Successfully create and apply a new database migration 
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Added%20Complex%20Data%20model.jpg" width="600"/>
+
 -	Update existing entities and create all new entities specified in tutorial
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Added%20all%20new%20entities.jpg" width="600"/>
+
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
-<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Initial%20Database.JPG" width="600"/>
-
-<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Seeded%20Database.JPG" width="600"/>
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Added%20Complex%20Data%20model.jpg" width="600"/>
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Complex%20Data%20Model%20Database%20.jpg" width="600"/>
 
 <br>
 
