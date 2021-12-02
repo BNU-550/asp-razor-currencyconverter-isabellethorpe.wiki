@@ -44,6 +44,9 @@ _Provide evidence of the following in the form of screenshots:_
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Customise%20Data%20Model.JPG" width="600"/>
 
 -	Show that times are no longer visible on the Student listings for “Enrollment date”
+
+<img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/Student%20Index%20Sorted.JPG" width="600"/>
+
 -	Show client-side validation working on the Create New Student page
 
 <img src="https://github.com/BNU-550/asp-mvc-contoso-isabellethorpe/blob/master/User%20Validation%20on%20fields.JPG" width="600"/>
